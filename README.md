@@ -1,1 +1,1 @@
-swift app to view clipboard on macos
+swift app to view system clipboard
